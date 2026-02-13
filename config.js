@@ -50,7 +50,7 @@ const CONFIG = {
     // Messages that appear after they say "Yes!"
     celebration: {
         title: "Yay! I'm the luckiest person in the world! 🎉💝💖💝💓",
-        message: " Now come get your gift, lotsss of big warm huggies and huge kissiess!! Tatuuu ",
+        message: " Now come get your gift, lotsss of big warm huggies and huge kissiess, enjoy the song.. and Tatuuu for being hewe, appreciating you fowevew muahhhh ",
         emojis: "🎁💖🤗💝💋❤️💕"  // These will bounce around
     },
 
